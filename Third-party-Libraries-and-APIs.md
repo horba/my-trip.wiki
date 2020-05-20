@@ -20,4 +20,5 @@ For easier work with date and time we use date-fns javascript library - [link to
 
 ### Specification and documentation REST API
 We use Swagger
+
 You can see tutorials how to integrate it in .net Core app [here](https://docs.microsoft.com/en-us/aspnet/core/tutorials/web-api-help-pages-using-swagger?view=aspnetcore-3.1)
