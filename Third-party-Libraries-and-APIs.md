@@ -16,7 +16,7 @@ We use VueI18n - vue version of i18n library for localization and translations -
 For easier work with date and time we use date-fns javascript library - [link to documentation](https://date-fns.org/docs/Getting-Started)
 
 
-## Backend Libraries:
+## Backend Libraries
 
 ### Specification and documentation REST API
 We use Swagger
