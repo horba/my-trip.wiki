@@ -16,7 +16,7 @@ We use **VueI18n** - vue version of i18n library for localization and translatio
 For easier work with date and time we use **date-fns** javascript library - [link to documentation](https://date-fns.org/docs/Getting-Started)
 
 ### HTTP client library 
-We use http promised client axios
+We use http promised client - **axios**
 You can see documentation by [this link](https://github.com/axios/axios)
 
 
