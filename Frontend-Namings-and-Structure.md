@@ -31,11 +31,11 @@ We have next file tree
 **Example** for film card component:
 
 > components
->> _film-card_
->>> _film-card_.component.html  
->>> _film-card_.component.css  
->>> _film-card_.component.js  
->>> _film-card_.component.vue  
+>> _trip-card_
+>>> _trip-card_.component.html  
+>>> _trip-card_.component.css  
+>>> _trip-card_.component.js  
+>>> _trip-card_.component.vue  
 
 
 **!Important:**
