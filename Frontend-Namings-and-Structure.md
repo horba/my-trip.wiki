@@ -45,24 +45,24 @@ We have next file tree
 
 ## Vue structures namings
 
-We have prefix for our component - ff (**F**ilm**F**inity)
+We have prefix for our component - mmt (**M**ake**M**e**T**rip)
 
 So, simple rules for js:
-* name of component's classes with prefix in upper CamelCase - `FfFilmCard`, `FFCelebrities`
-* name of views's classes without prefix, but with View in the end of name in upper CamelCase - `CelebritiesView`
+* name of component's classes with prefix in upper CamelCase - `MmtTripCard`
+* name of views's classes without prefix, but with View in the end of name in upper CamelCase - `FutureTripsView`
 * name of layouts's classes without prefix, but with Layout in the end of name in upper CamelCase - `MenuLayout`
 * component's variables, methods etc - in lower camelCase - `isValid`, `onInput` etc
 
 About Components Namings (Tags)
-* name property of component (future tag of component) - in kebab-case - so `<ff-film-card/>`
-* name property of view (future tag of component) - in kebab-case - so `<celebrities-view/>`
+* name property of component (future tag of component) - in kebab-case - so `<mmt-trip-card/>`
+* name property of view (future tag of component) - in kebab-case - so `<future-trips-view/>`
 * name property of layout (future tag of component) - in kebab-case - so `<menu-layout/>`
-* name of properties for component, layout, etc - in lower camelCase - so `<ff-film-card isHorisontal/>`
+* name of properties for component, layout, etc - in lower camelCase - so `<mmt-trip-card isHorisontal/>`
 
 ## Routes names
 
 ### Frontend
-in kebab - `/celebrities-list`
+in kebab - `/future-trips`
 
 ### API
 in lower camelCase - `api/userSettings`
