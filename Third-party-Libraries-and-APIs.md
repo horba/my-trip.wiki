@@ -26,3 +26,13 @@ You can see documentation by [this link](https://github.com/axios/axios)
 We use **Swagger**
 
 You can see tutorials how to integrate it in .net Core app [here](https://docs.microsoft.com/en-us/aspnet/core/tutorials/web-api-help-pages-using-swagger?view=aspnetcore-3.1)
+
+### Data Base provider
+We use **Entity Framework**
+
+You can see tutorials how to integrate it in .net Core app [here](https://www.entityframeworktutorial.net/efcore/entity-framework-core.aspx), or [here](https://docs.microsoft.com/en-us/ef/core/miscellaneous/cli/)
+
+### Mapper
+We use **AutoMapper**
+
+[Official site wich tutorial](https://automapper.org/)
